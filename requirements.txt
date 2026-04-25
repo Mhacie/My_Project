@@ -1,0 +1,18 @@
+# requirements.txt — pinned for Python 3.8.10
+# Last verified compatible set for Python 3.8.x
+
+streamlit
+pandas
+numpy<3.0.0
+scipy
+pyyaml
+xgboost
+scikit-learn
+shap
+plotly
+faker
+matplotlib
+seaborn
+joblib
+openpyxl
+watchdog
